@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white">
+
+    <!-- Можно добавить фоновую картинку или другие элементы -->
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        android:src="@drawable/ic_launcher_background" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:text="Добро пожаловать!"
+        android:textSize="24sp"
+        android:textColor="#000" />
+
+    <!-- Кнопка по заданию -->
+    <Button
+        android:id="@+id/buttonTask"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top|center_horizontal"
+        android:layout_margin="25dp"
+        android:backgroundTint="#580F37EB"
+        android:padding="15dp"
+        android:text="Лабораторная работа 01 FrameLayout" />
+
+</FrameLayout>
